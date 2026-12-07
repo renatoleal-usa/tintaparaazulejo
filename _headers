@@ -1,0 +1,8 @@
+# Cabeçalhos de cache — usados apenas se o site for publicado no Cloudflare Pages.
+# No GitHub Pages este arquivo é ignorado; configure o cache por Regras de Cache da Cloudflare (ver README.md).
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/*.html
+  Cache-Control: public, max-age=600
+/
+  Cache-Control: public, max-age=600
